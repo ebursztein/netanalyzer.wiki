@@ -19,6 +19,8 @@ What makes netanalyzer unique is the availability of the following features:
 * High performance thank's to the use of a multi-threaded architecture
 * Modular Reporting
 
+# Available reports
+
 Figuring out why a network behave a way or an other requires to analyze the network from multiple perspective ranging from hosts, to protocol to errors . For instance finding who exhaust all the bandwidth requires to focus on the host perspective, where as setuping the Q.O.S. requires to focus on the protocols usage one. That is why NetAnalyzer offers the following perspectives to provide you the exact information you need:
 
 * Network overview
