@@ -1,6 +1,6 @@
 This tutorial will guide you through the installation process and your first use of netAnalyzer.
 
-=Installation
+# Installation
 
 Currently the program have been successfully installed and running on
 
@@ -9,7 +9,7 @@ Ubuntu 7.10
 OSX 10.5
 The BSD build should work but haven't been fully tested.
 
-=Dependencies
+# Dependencies
 
 netAnalyzer requires two libraries to work: 
 * The libpcap : to capture packets 
@@ -17,19 +17,19 @@ netAnalyzer requires two libraries to work:
 
 These two libraries are fairly common therefore if they are not installed on your system you can find them in your distribution repository.
 
-==Debian/Ubuntu
+## Debian/Ubuntu
 
 Here is how to install them on a Debian/Ubuntu system: 
 * To install the libpcap: sudo apt-get install libpcap-dev 
 * To install the libpcre: sudo apt-get install libpcre3-dev
 
-==OSX
+## OSX
 
 libpcap and pcre can be installed on OSX thanks to macport (http://www.macports.org/) * To install the libpcap:sudo port install libpcap * To install the libpcre:sudo port install pcre
 
 Once the libpcap and the libpcre are installed you can proceed to the installation itself.
 
-=Installing netAnalyzer
+# Installing netAnalyzer
 
 You can install netAnalyzer by doing the following: 
 * Download its sources 
@@ -38,7 +38,7 @@ You can install netAnalyzer by doing the following:
 * Compile it: make 
 * Install it (as root): make install If everything went well you should have a copy of the netAnalyzer binary installed in the the /usr/bin directory and the configuration directory in /etc/netAnalyzer/conf
 
-=First use
+# First use
 
 A quick summary of the set of available option is always available through the -h option.
 
